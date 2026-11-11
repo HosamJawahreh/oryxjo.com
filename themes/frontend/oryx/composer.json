@@ -1,0 +1,19 @@
+{
+    "name": "frontend/oryx",
+    "description": "ORYX — Smart Business Solutions",
+    "type": "laravel-theme",
+    "version": "1.0.0",
+    "minimum-stability": "stable",
+    "authors": [
+        {
+            "name": "ORYX",
+            "email": "info@oryxjo.com"
+        }
+    ],
+    "extra": {
+        "theme": {
+            "parent": "frontend/lemars",
+            "active": true
+        }
+    }
+}

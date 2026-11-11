@@ -1,0 +1,629 @@
+/* ORYX — premium refinements */
+
+:root {
+  --header-h: 6.25rem;
+}
+
+.oryx-body {
+  background:
+    radial-gradient(1100px 480px at 100% -8%, rgba(42, 166, 245, .05), transparent 55%),
+    #fff;
+}
+
+/* ---------- Header: logo fully visible, icons restored ---------- */
+.site-header {
+  height: var(--header-h);
+  overflow: visible;
+  background: rgba(255, 255, 255, .96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(15, 40, 90, .07);
+  box-shadow: 0 8px 24px rgba(3, 22, 58, .05);
+}
+.site-header.is-scrolled {
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(3, 22, 58, .08);
+}
+
+.header-inner {
+  height: 100%;
+  gap: .75rem 1rem;
+  overflow: visible;
+}
+
+.brand {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: .4rem 0;
+  overflow: visible;
+}
+.brand .oryx-logo,
+.brand .oryx-logo--header,
+.brand .oryx-logo--nav {
+  display: block;
+  width: 10.5rem !important;
+  height: auto !important;
+  max-height: 3.5rem !important;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.main-nav {
+  flex: 1 1 auto;
+  justify-content: center;
+  align-items: center;
+  gap: .1rem 1.1rem;
+  flex-wrap: nowrap;
+}
+.main-nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  font-size: .8125rem;
+  font-weight: 600;
+  color: #1a2f5b;
+  white-space: nowrap;
+  padding: .3rem 0;
+}
+.main-nav__link i {
+  font-size: .9rem;
+  color: #1f78e6;
+  line-height: 1;
+}
+.main-nav__link:hover i,
+.main-nav__link.is-active i {
+  color: var(--orange);
+}
+
+.header-actions {
+  flex: 0 0 auto;
+  margin-inline-start: 0;
+}
+.lang-switch__btn {
+  border: 1px solid rgba(15, 40, 90, .12);
+  background: #fff;
+  border-radius: .55rem;
+  padding: .42rem .8rem;
+  font-weight: 600;
+  font-size: .8125rem;
+}
+.btn-oryx--header {
+  height: 2.6rem !important;
+  padding: 0 1.15rem !important;
+  font-size: .8125rem !important;
+  border-radius: .6rem;
+  box-shadow: 0 10px 22px -10px rgba(255, 84, 14, .55);
+}
+
+/* ---------- Buttons ---------- */
+.btn-oryx {
+  letter-spacing: .02em;
+  border-radius: .65rem;
+  box-shadow: 0 14px 28px -12px rgba(255, 84, 14, .55);
+}
+.btn-oryx:hover { transform: translateY(-2px); }
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: clamp(32rem, 74vh, 40rem);
+  display: flex;
+  align-items: center;
+}
+.hero__media::before {
+  background:
+    linear-gradient(105deg, rgba(2, 10, 28, .94) 0%, rgba(2, 12, 32, .78) 42%, rgba(2, 12, 32, .28) 72%, rgba(2, 12, 32, .12) 100%),
+    linear-gradient(0deg, rgba(2, 10, 28, .55) 0%, transparent 42%) !important;
+}
+.hero__inner {
+  padding-top: 4.5rem !important;
+  padding-bottom: 3.5rem !important;
+}
+.hero__title {
+  font-size: clamp(2.2rem, 1.1rem + 3.4vw, 3.4rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.06 !important;
+  letter-spacing: -.035em !important;
+  max-width: 12em;
+  margin-bottom: 1.1rem !important;
+}
+.hero__lead {
+  font-size: 1.02rem !important;
+  line-height: 1.7 !important;
+  color: rgba(232, 240, 252, .9) !important;
+  max-width: 34rem !important;
+}
+.hero__location {
+  border-radius: 999px !important;
+  background: rgba(4, 14, 34, .55) !important;
+}
+
+/* ---------- About story cards (no clipping) ---------- */
+.story-grid {
+  align-items: stretch !important;
+}
+.story-block,
+.solution-card,
+.project-card,
+.location-card,
+.insight-card,
+.service-panel {
+  border: 1px solid rgba(15, 40, 90, .08);
+  box-shadow: 0 18px 40px rgba(3, 22, 58, .06);
+  border-radius: 1.1rem;
+  overflow: visible;
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.story-block {
+  padding: 1.85rem 1.85rem 1.9rem !important;
+  background: #fff !important;
+  overflow: visible !important;
+}
+.story-block[data-reveal],
+.story-block[data-reveal].is-visible {
+  transform: none !important;
+}
+.solution-card:hover,
+.project-card:hover,
+.location-card:hover,
+.insight-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 50px rgba(3, 22, 58, .12);
+}
+.story-block .btn-oryx {
+  margin-top: 1.5rem;
+}
+
+/* ---------- Page hero ---------- */
+.page-hero {
+  background: linear-gradient(135deg, #020b1f 0%, #0b1d5b 55%, #15407f 100%);
+  color: #fff;
+  padding: 5.75rem 0 4rem;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(620px 280px at 88% 18%, rgba(42,166,245,.26), transparent 60%),
+    radial-gradient(520px 240px at 8% 88%, rgba(255,90,20,.14), transparent 55%);
+  pointer-events: none;
+}
+.page-hero .eyebrow { color: #ff9a4a; }
+.page-hero .section-title,
+.page-hero h1 {
+  color: #fff;
+  position: relative;
+  font-size: clamp(1.9rem, 1.1rem + 2vw, 2.75rem);
+}
+.page-hero__lead {
+  position: relative;
+  max-width: 42rem;
+  color: rgba(235, 243, 255, .86);
+  margin-top: 1rem;
+  line-height: 1.7;
+}
+
+/* ---------- Contact: clean professional layout ---------- */
+.contact {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 4.5rem 0 5rem !important;
+  overflow: visible !important;
+}
+.contact__inner {
+  height: auto !important;
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 2.5rem !important;
+  align-items: start !important;
+}
+.contact__copy {
+  padding: 0 !important;
+}
+.contact__copy .section-title {
+  line-height: 1.2 !important;
+  margin-bottom: 1rem !important;
+}
+.contact__text {
+  max-width: 36rem !important;
+  font-size: 1rem !important;
+  line-height: 1.75 !important;
+}
+.contact__details {
+  grid-template-columns: 1fr !important;
+  gap: 1rem !important;
+  margin-top: 1.75rem !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+.contact__details li {
+  gap: .85rem !important;
+  min-height: auto !important;
+  font-size: .95rem !important;
+}
+.contact__details li > i {
+  width: 2.4rem !important;
+  height: 2.4rem !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: .7rem;
+  background: rgba(255, 90, 20, .1);
+  font-size: 1.1rem !important;
+  color: var(--orange) !important;
+}
+.contact__building {
+  display: none !important;
+}
+.contact-form {
+  width: 100% !important;
+  max-width: 36rem;
+  margin: 0 !important;
+  padding: 1.75rem !important;
+  border-radius: 1.1rem !important;
+  background: #fff !important;
+  border: 1px solid var(--line) !important;
+  box-shadow: 0 20px 50px rgba(3, 22, 58, .08) !important;
+}
+.contact-form .form-control {
+  background: #f7f9fc !important;
+  border: 1px solid #d9e3f0 !important;
+  border-radius: .65rem !important;
+  min-height: 3rem;
+}
+.contact-form .form-control:focus {
+  border-color: #2aa6f5 !important;
+  box-shadow: 0 0 0 .2rem rgba(42,166,245,.15) !important;
+  background: #fff !important;
+}
+.contact-form textarea.form-control {
+  min-height: 8rem !important;
+  height: auto !important;
+}
+.contact-label {
+  display: block;
+  margin-bottom: .4rem;
+  font-family: var(--font-head);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+.contact-hint {
+  margin: 0 0 .85rem;
+  font-size: .8rem;
+  color: var(--text-soft);
+}
+.contact__details strong {
+  display: inline-block;
+  margin-bottom: .15rem;
+  font-size: .78rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: #6b7c93;
+}
+.contact__social {
+  display: flex;
+  gap: .75rem;
+}
+
+@media (min-width: 992px) {
+  .contact__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(20rem, 34rem) !important;
+    gap: 3.5rem !important;
+    align-items: start !important;
+  }
+  .contact-form {
+    max-width: none;
+  }
+}
+
+.cta-band {
+  background: linear-gradient(135deg, rgba(2,11,31,.98), rgba(11,29,91,.95));
+  color: #fff;
+  padding: 4.5rem 0;
+  text-align: center;
+}
+.cta-band .section-title { color: #fff; }
+.cta-band p {
+  color: rgba(235,243,255,.86);
+  max-width: 36rem;
+  margin: .9rem auto 1.5rem;
+}
+
+.site-footer {
+  background: linear-gradient(180deg, #041738 0%, #010914 100%);
+}
+
+/* Arabic */
+.is-rtl .oryx-body,
+.is-rtl h1, .is-rtl h2, .is-rtl h3,
+.is-rtl .section-title, .is-rtl .hero__title,
+.is-rtl .main-nav__link, .is-rtl .btn-oryx,
+.is-rtl .btn-ghost, .is-rtl .btn-outline-oryx, .is-rtl .eyebrow {
+  font-family: var(--font-ar) !important;
+}
+.is-rtl .hero__title { font-weight: 800; }
+.is-rtl .section-title { font-weight: 700; }
+.is-rtl .main-nav__link, .is-rtl .lang-switch__btn { font-weight: 600; }
+.is-rtl .brand .oryx-logo,
+.is-rtl .brand .oryx-logo--header { object-position: right center; }
+.is-rtl .main-nav { direction: rtl; }
+.is-rtl .mobile-nav__contact i,
+.is-rtl .hero__location i,
+.is-rtl .contact__details i {
+  margin-right: 0;
+  margin-left: .5rem;
+}
+
+/* ---------- Arabic hero: mirror EN composition ----------
+   EN: copy left, building right.
+   AR: copy right, building left — text stays on the navy field,
+   never over the facade ORYX mark.
+*/
+.is-rtl .hero {
+  background: radial-gradient(60rem 40rem at 80% 40%, #04132e 0%, #010a1b 70%);
+}
+.is-rtl .hero__inner {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* start = right in RTL */
+}
+.is-rtl .hero__title {
+  max-width: 14em;
+  width: 100%;
+}
+.is-rtl .hero__lead {
+  max-width: 34rem !important;
+  width: 100%;
+}
+.is-rtl .hero__actions,
+.is-rtl .hero__values {
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 36rem;
+}
+.is-rtl .hero__media img {
+  object-position: 28% center !important;
+}
+.is-rtl .hero__media::before {
+  background:
+    linear-gradient(270deg, rgba(2, 10, 28, .96) 0%, rgba(2, 12, 32, .88) 42%, rgba(2, 12, 32, .4) 72%, rgba(2, 12, 32, .1) 100%),
+    linear-gradient(0deg, rgba(2, 10, 28, .55) 0%, transparent 42%) !important;
+}
+
+@media (min-width: 768px) {
+  .is-rtl .hero__media {
+    left: 0 !important;
+    right: 28% !important;
+    width: auto !important;
+  }
+  .is-rtl .hero__media::before {
+    background:
+      linear-gradient(270deg, #010a1b 0%, rgba(1, 10, 27, .88) 22%, rgba(1, 10, 27, .28) 62%, rgba(1, 10, 27, 0) 100%),
+      linear-gradient(0deg, rgba(1, 10, 27, .55) 0%, rgba(1, 10, 27, 0) 35%) !important;
+  }
+  .is-rtl .hero__location {
+    right: auto !important;
+    left: calc(var(--bs-gutter-x, 1.5rem) * .5) !important;
+    margin: 0 !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  .is-rtl .hero__media {
+    right: auto !important;
+    left: -4.5625rem !important;
+    width: 56.375rem !important;
+  }
+  .is-rtl .hero__media img {
+    object-position: 36% center !important;
+  }
+  .is-rtl .hero__media::before {
+    background:
+      linear-gradient(270deg, #010a1b 0%, rgba(1, 10, 27, .94) 9%, rgba(1, 10, 27, .55) 22%, rgba(1, 10, 27, 0) 40%),
+      linear-gradient(0deg, rgba(1, 10, 27, .35) 0%, rgba(1, 10, 27, 0) 25%) !important;
+  }
+  .is-rtl .hero__inner {
+    padding: 5.1875rem .5rem 0 0 !important;
+  }
+  .is-rtl .hero__inner > :not(.hero__location) {
+    max-width: 36rem;
+  }
+  .is-rtl .hero__title {
+    max-width: 14em;
+  }
+  .is-rtl .hero__values {
+    margin-left: 0 !important;
+    margin-right: -.4375rem;
+  }
+  .is-rtl .hero__location {
+    left: -1.5rem !important;
+    right: auto !important;
+  }
+}
+
+/* ---------- Arabic Why ORYX: mirror EN composition ----------
+   EN: copy left (light) + photo/stats panel right.
+   AR: copy right (light) + photo/stats panel left.
+*/
+.is-rtl .why__copy {
+  text-align: right;
+}
+.is-rtl .why__motto {
+  letter-spacing: 0;
+}
+.is-rtl .why__board {
+  background:
+    linear-gradient(270deg, rgba(4, 23, 56, .97) 0%, rgba(4, 23, 56, .86) 50%, rgba(4, 23, 56, .3) 100%),
+    url("../img/why.jpg") 65% center / cover no-repeat,
+    var(--deep-2);
+}
+.is-rtl .step__icon {
+  margin-left: 0;
+  margin-right: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .is-rtl .why__motto {
+    right: auto;
+    left: calc(50vw - 50% + 2rem);
+  }
+}
+
+@media (min-width: 1200px) {
+  .is-rtl .why {
+    background:
+      repeating-linear-gradient(90deg, rgba(42, 125, 225, .05) 0 1px, transparent 1px 6px) 100% 100% / 30rem 9rem no-repeat,
+      linear-gradient(260deg, #ffffff 0%, #f4f8fe 30%, #eaf2fc 45%);
+  }
+  .is-rtl .why__copy {
+    padding: 2.375rem .3125rem 0 0;
+    /* pin to the clear light side (physical right) */
+    margin-left: auto !important;
+    margin-right: 0 !important;
+  }
+  .is-rtl .why__panel {
+    left: 0 !important;
+    right: 37.5625rem !important;
+    clip-path: polygon(
+      0 0,
+      calc(100% - 0px) 0,
+      calc(100% - .7rem) 7%,
+      calc(100% - 1.35rem) 13%,
+      calc(100% - 1.95rem) 20%,
+      calc(100% - 2.5rem) 27%,
+      calc(100% - 2.95rem) 33%,
+      calc(100% - 3.35rem) 40%,
+      calc(100% - 3.65rem) 47%,
+      calc(100% - 3.9rem) 53%,
+      calc(100% - 4.05rem) 60%,
+      calc(100% - 4.12rem) 67%,
+      calc(100% - 4.12rem) 73%,
+      calc(100% - 4rem) 80%,
+      calc(100% - 3.85rem) 87%,
+      calc(100% - 3.65rem) 93%,
+      calc(100% - 3.4375rem) 100%,
+      0 100%
+    );
+    background: linear-gradient(270deg, #031535 0%, #05193f 60%, #051a40 100%);
+  }
+  .is-rtl .why__photo {
+    right: auto !important;
+    left: -3.3125rem !important;
+    -webkit-mask-image: linear-gradient(270deg, transparent 0, rgba(0, 0, 0, .6) 18%, #000 40%);
+    mask-image: linear-gradient(270deg, transparent 0, rgba(0, 0, 0, .6) 18%, #000 40%);
+  }
+  .is-rtl .why__panel::after {
+    background: linear-gradient(270deg, rgba(4, 22, 58, .35) 0%, rgba(4, 22, 58, .15) 40%, rgba(4, 22, 58, 0) 60%);
+  }
+  .is-rtl .why__stats {
+    /* sit on the solid navy band, just inside the curved edge */
+    left: auto !important;
+    right: 34rem !important;
+  }
+  .is-rtl .why__stats li {
+    direction: rtl;
+    justify-content: flex-start;
+    text-align: right;
+  }
+  .is-rtl .why__stats i {
+    margin-right: 0 !important;
+    margin-left: 1.5rem !important;
+  }
+  .is-rtl .why__motto {
+    left: 14.125rem !important;
+    right: auto !important;
+    transform: translateX(-50%);
+  }
+
+  /* ---------- Arabic Approach: mirror EN composition ---------- */
+  .is-rtl .approach__inner {
+    padding: 1.5625rem .3125rem 0 0;
+    text-align: right;
+  }
+  .is-rtl .approach__note {
+    left: 30rem !important;
+    right: auto !important;
+    max-width: 22rem;
+    text-align: right;
+  }
+  .is-rtl .approach__media {
+    right: auto !important;
+    left: -3.5rem !important;
+    width: 26.5rem !important;
+  }
+  .is-rtl .approach__media img {
+    -webkit-mask-image: linear-gradient(270deg, transparent 0%, rgba(0, 0, 0, .55) 18%, #000 38%);
+    mask-image: linear-gradient(270deg, transparent 0%, rgba(0, 0, 0, .55) 18%, #000 38%);
+  }
+  .is-rtl .steps {
+    margin: 2.25rem .1875rem 0 2.75rem;
+    direction: rtl;
+  }
+  .is-rtl .step {
+    text-align: right;
+  }
+  .is-rtl .step__top {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+  .is-rtl .step__icon {
+    margin-left: 0;
+    margin-right: 1.25rem;
+  }
+  .is-rtl .step__line {
+    left: 1.25rem !important;
+    right: 7.75rem !important;
+    background: linear-gradient(270deg, rgba(31, 120, 230, 0) 0%, rgba(31, 120, 230, .4) 100%);
+  }
+  .is-rtl .step__line::after {
+    right: auto;
+    left: 0;
+    border-top: none;
+    border-right: none;
+    border-bottom: 1px solid rgba(31, 120, 230, .45);
+    border-left: 1px solid rgba(31, 120, 230, .45);
+    transform: rotate(45deg);
+  }
+  .is-rtl .step__arrow {
+    /* physical left = toward next step in RTL sequence */
+    left: 1.75rem !important;
+    right: auto !important;
+  }
+  .is-rtl .step:nth-child(2) .step__arrow,
+  .is-rtl .step:nth-child(3) .step__arrow {
+    left: 1.5rem !important;
+  }
+}
+
+html:not(.js-ready) [data-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (max-width: 1199.98px) {
+  :root { --header-h: 5.75rem; }
+  .brand .oryx-logo,
+  .brand .oryx-logo--header,
+  .brand .oryx-logo--nav {
+    width: 9.275rem !important;
+    max-height: 3.05rem !important;
+  }
+}
+@media (max-width: 991.98px) {
+  :root { --header-h: 5.25rem; }
+  .brand .oryx-logo,
+  .brand .oryx-logo--header,
+  .brand .oryx-logo--nav {
+    width: 8.05rem !important;
+    max-height: 2.625rem !important;
+  }
+  .page-hero { padding: 4.25rem 0 3rem; }
+  .story-block { padding: 1.5rem !important; }
+}

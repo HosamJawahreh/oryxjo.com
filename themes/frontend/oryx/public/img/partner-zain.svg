@@ -1,0 +1,15 @@
+<svg class="partner-logo partner-logo--zain" viewBox="0 0 178 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Zain">
+  <defs>
+    <linearGradient id="zain-grad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6b2b8f"/><stop offset=".55" stop-color="#2d58c8"/><stop offset="1" stop-color="#25c2c6"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#zain-grad)" stroke-linecap="round" transform="scale(1.17)">
+    <path d="M9.9 39.5A22 22 0 1 1 18 47.1" stroke-width="4.6"/>
+    <path d="M16 35.5A15 15 0 1 1 22.6 41" stroke-width="4"/>
+    <path d="M22.5 32A8 8 0 1 1 26 35" stroke-width="3.6"/>
+    <path d="M18 47.1C12 52 6 54 1.5 54" stroke-width="3.4"/>
+    <path d="M22.6 41C17 47.5 10 50 4 49.5" stroke-width="2.6"/>
+  </g>
+  <text x="66" y="50" font-family="'Manrope',Arial,sans-serif" font-weight="600" font-size="50" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#22bfc6">zain</text>
+</svg>
