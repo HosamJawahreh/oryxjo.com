@@ -1,4 +1,3 @@
-mysqldump: [Warning] Using a password on the command line interface can be insecure.
 -- MySQL dump 10.13  Distrib 8.0.46, for Linux (x86_64)
 --
 -- Host: 127.0.0.1    Database: oryx
@@ -1135,6 +1134,10 @@ LOCK TABLES `users` WRITE;
 INSERT INTO `users` VALUES (1,'','Adel Al-daisat','Adel','Al-daisat','info@oryxjo.com',NULL,'$2y$10$QcGSL13pHY9Yj.18a5ojHeLqkYe4koO8AxEzEWd7HhVtTQLJ64FQi',NULL,NULL,NULL,'1794435646.WhatsApp Image 2026-09-21 at 8.54.18 PM.jpeg','xsNFb38EjgoQYfM94yfBVs8U6oq2TJ0etxbaQyjyZ1HNh22wg3tzkwzRhMr0','2026-11-12 00:16:54','2026-11-12 00:50:46');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
+
+--
+-- Dumping routines for database 'oryx'
+--
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
@@ -1145,4 +1148,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-01  1:13:32
+-- Dump completed on 2026-12-01  1:28:10
