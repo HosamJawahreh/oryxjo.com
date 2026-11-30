@@ -19,6 +19,9 @@ Route::middleware(['theme','DzFrontLangMiddleware'])->controller(HomeController:
 	Route::match(['get', 'post'], '/language', 'themelanguage')->name('language');
 	Route::post('/comment/store', 'comment_store')->name('home.comments.store');
 
+	// Explicit homepage — required so "/" loads Reading.home_page (slug: home)
+	Route::get('/', 'index')->name('home');
+
 	try {
 		if(Schema::hasTable('configurations'))
 		{
@@ -44,7 +47,7 @@ Route::middleware(['theme','DzFrontLangMiddleware'])->controller(HomeController:
 		
 			Route::get('/blog', 'blogslist');
 			Route::post('/ajax-get-data', 'ajax_get_data')->name('front.ajax_get_data');
-		   	Route::match(['get','post'],$pageLink, 'detail')->name('permalink.page_action');
+		   	Route::match(['get','post'],$pageLink, 'detail')->name('permalink.page_action')->where('slug', '^(?!home$).+');
 	   		// Route::match(['get','post'],$link, 'detail')->name('permalink.action');
 	   		
 	   		try {
